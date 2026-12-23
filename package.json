@@ -1,0 +1,43 @@
+{
+  "name": "pulsechat",
+  "version": "1.0.0",
+  "description": "Real-time chat with rooms, presence, typing indicators and SQLite message history. Node.js + WebSockets, no framework.",
+  "type": "module",
+  "main": "src/server.js",
+  "bin": {
+    "pulsechat": "src/index.js"
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning src/index.js",
+    "dev": "node --watch --disable-warning=ExperimentalWarning src/index.js",
+    "test": "node --disable-warning=ExperimentalWarning --test \"test/**/*.test.js\"",
+    "test:coverage": "node --disable-warning=ExperimentalWarning --test --experimental-test-coverage --test-coverage-include=\"src/**\" --test-coverage-include=\"public/js/**\" \"test/**/*.test.js\"",
+    "lint": "eslint .",
+    "screenshots": "node --disable-warning=ExperimentalWarning scripts/screenshots.mjs"
+  },
+  "keywords": [
+    "chat",
+    "websocket",
+    "realtime",
+    "nodejs",
+    "sqlite",
+    "ws"
+  ],
+  "author": "abdulrehmanh1678-hub",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/abdulrehmanh1678-hub/pulsechat.git"
+  },
+  "dependencies": {
+    "ws": "^8.18.3"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.1",
+    "eslint": "^9.39.1",
+    "globals": "^16.5.0"
+  }
+}

@@ -1,0 +1,16 @@
+services:
+  pulsechat:
+    build: .
+    image: pulsechat
+    ports:
+      - "3000:3000"
+    environment:
+      # Set this to your public URL when the app sits behind a domain.
+      # ALLOWED_ORIGINS: https://chat.example.com
+      HISTORY_LIMIT: "50"
+    volumes:
+      - pulsechat-data:/data
+    restart: unless-stopped
+
+volumes:
+  pulsechat-data:
